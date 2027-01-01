@@ -11,9 +11,9 @@
 .focus i:nth-child(3) { left: 0; bottom: 0; border-right: 0; border-top: 0; } .focus i:nth-child(4) { right: 0; bottom: 0; border-left: 0; border-top: 0; }
 .hchip { position: absolute; z-index: 3; display: grid; padding: 10px 15px 11px; border-radius: 16px; font-size: 15px; line-height: 1.3; white-space: nowrap; color: #fff;
   background: rgba(20,20,24,.72); -webkit-backdrop-filter: blur(16px) saturate(150%); backdrop-filter: blur(16px) saturate(150%); border: 1px solid rgba(255,255,255,.4); box-shadow: 0 0 26px rgba(255,255,255,.14), 0 16px 40px rgba(0,0,0,.5); }
-.hchip small { font-size: 12px; color: rgba(245,243,239,.7); }
+.hchip small { font-size: 12px; color: rgba(245,245,246,.7); }
 .hchip .hb, .hchip .ha { grid-area: 2 / 1; } .hchip .hb { visibility: hidden; }
-.hchip.bad { border: 1px dashed rgba(255,255,255,.28); box-shadow: none; color: rgba(245,243,239,.66); }
+.hchip.bad { border: 1px dashed rgba(255,255,255,.28); box-shadow: none; color: rgba(245,245,246,.66); }
 .hchip.bad .hb { visibility: visible; } .hchip.bad .ha { visibility: hidden; }
 .c1 { left: -34px; top: 5%; } .c2 { right: -18px; top: 14.5%; } .c3 { left: -26px; top: 67%; }
 

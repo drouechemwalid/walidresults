@@ -1,0 +1,37 @@
+/* THE brand chart on the site (Walid, 1 Jan 2027, rules: charte/CHARTE.md): black and white + Poppins. Loaded after style.css and motion.css. */
+:root { --blue: #ffffff; --terra: var(--blue); --ink: #f5f5f6; --muted: rgba(235,235,238,.7);
+  --serif: "Poppins", -apple-system, "Segoe UI", sans-serif; --sans: var(--serif); }
+body { font-weight: 400; letter-spacing: 0; }
+
+/* type: one family, the weight gives the order. Bold = what matters, light = what leads to it */
+h1, h2, .big, .totals b, .rafter b, .vtxt b { text-shadow: none; }
+h1, h2 { font-weight: 500; letter-spacing: -.03em; font-variation-settings: normal; text-wrap: balance; }
+.hero h1 { font-weight: 300; font-size: clamp(35px, 5.4vw, 64px); line-height: 1.06; letter-spacing: -.035em; text-wrap: wrap; }
+.hero h1 em { font-style: normal; font-weight: 500; color: var(--blue); text-shadow: 0 0 60px rgba(255,255,255,.28); }
+@media (min-width: 1000px) { .hero .lead { max-width: 540px; } }   /* clear of the floating result labels */
+.head h1 { font-size: clamp(33px, 5.2vw, 58px); }
+.eyebrow { font-weight: 500; letter-spacing: .12em; }
+.brand, .mefig b, .who, .rname, .steps b, .brandcard h3, .filmgroup figcaption b { font-weight: 500; letter-spacing: -.015em; }
+.name, .sub, .s90-step h3 { font-weight: 500; letter-spacing: -.03em; }
+.totals b, .rafter b, .big, .vtxt b, .s90-meter b { font-weight: 500; letter-spacing: -.025em; font-variant-numeric: tabular-nums; }
+.rafter b { font-size: 23px; line-height: 1.2; }
+.faq summary, .reel .rtitle { font-weight: 500; }
+.trust li { font-weight: 500; }
+.story-me blockquote { font-style: normal; font-weight: 300; letter-spacing: -.015em; }
+.btn { font-weight: 500; }
+
+/* blue replaces every copper detail */
+body::before { background:
+  radial-gradient(38vmax 38vmax at 18% 22%, rgba(255,255,255,.10), transparent 60%),
+  radial-gradient(34vmax 34vmax at 82% 30%, rgba(130,130,136,.18), transparent 60%),
+  radial-gradient(40vmax 40vmax at 60% 85%, rgba(110,110,116,.14), transparent 62%); }
+.results .eyebrow, .rcard .more, .s90-meter b, .s90-step i { color: var(--blue); }
+.rbefore i { color: #a3a3a8; }
+.rbefore .x { background-image: linear-gradient(#a3a3a8, #a3a3a8); }
+.rcard:hover { border-color: rgba(255,255,255,.5); }
+.rcard::before, .feature::before { background-image: linear-gradient(140deg, rgba(255,255,255,.5), rgba(255,255,255,.05) 35%, rgba(255,255,255,.4)); }
+.btn.light:hover { background: #fff; }
+.steps .run { background: var(--blue); box-shadow: 0 0 14px rgba(255,255,255,.8); }
+@media (min-width: 901px) { .totals { grid-template-columns: 1.5fr 1.3fr 1fr 1fr; } .totals b { font-size: 25px; } }
+
+.hero h1 { color: rgba(245,245,246,.72); } .hero h1 em { color: #fff; }

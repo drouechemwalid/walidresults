@@ -53,7 +53,7 @@
   var sec = document.querySelector('.s90');
   if (sec) {
     var steps = $('.s90-step'), num = document.getElementById('s90n'), img = sec.querySelector('img'), cv = sec.querySelector('canvas'), ctx = cv.getContext('2d');
-    var KEY = [1, 12, 21, 30, 39, 48, 57, 72], N = 72, frames = [], cur = 1, want = 1, now = 1, pos = 0, mid = [], shown = { v: 10 }, active = -1;
+    var KEY = [1, 12, 21, 30, 39, 48, 57, 66, 81], N = 81, frames = [], cur = 1, want = 1, now = 1, pos = 0, mid = [], shown = { v: 10 }, active = -1;
     var src = function (i) { return 's90/s' + String(i).padStart(3, '0') + '.webp'; };
     var ok = function (i) { var f = frames[i]; return f && f.complete && f.naturalWidth; };
     function draw() {
@@ -77,7 +77,7 @@
       var a = Math.round(pos);
       if (a !== active) {
         active = a; steps.forEach(function (s, i) { s.classList.toggle('on', i === a); });
-        gsap.to(shown, { v: Math.min(100, 10 + a * 15), duration: .7, overwrite: true, onUpdate: function () { num.textContent = Math.round(shown.v); } });
+        gsap.to(shown, { v: Math.min(100, 10 + a * 90 / (steps.length - 2)), duration: .7, overwrite: true, onUpdate: function () { num.textContent = Math.round(shown.v); } });
       }
     }
     num.textContent = 10; img.src = src(1);

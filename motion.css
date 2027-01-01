@@ -17,7 +17,7 @@
 .hchip.bad .hb { visibility: visible; } .hchip.bad .ha { visibility: hidden; }
 .c1 { left: -34px; top: 5%; } .c2 { right: -18px; top: 14.5%; } .c3 { left: -26px; top: 67%; }
 
-/* the 90 %: one shop, six hidden rooms */
+/* the 90 %: one shop, seven hidden rooms */
 .s90 { position: relative; max-width: 1180px; margin: 40px auto 0; padding: 0 24px; display: grid; grid-template-columns: 1.05fr 1fr; gap: 40px; }
 .s90-stage { position: sticky; top: 0; height: 100vh; height: 100svh; display: grid; place-items: center; }
 .s90-pic { position: relative; width: min(100%, 74vh); aspect-ratio: 4 / 5;
@@ -63,6 +63,6 @@
 .anim .reels, .anim .rcards { perspective: 1400px; }
 .w90 { display: inline-block; white-space: nowrap; }
 @media (min-width: 1200px) { .c1 { left: -62px; top: 7%; } .c2 { right: -78px; top: 7%; } .c3 { left: -40px; } }
-@media (max-width: 760px) { .hchip { font-size: 13.5px; padding: 8px 12px 9px; border-radius: 14px; } .c1 { left: -6px; top: 3%; } .c2 { right: -6px; top: 12.5%; } .c3 { left: -6px; top: 68%; } }
+@media (max-width: 760px) { .hchip { font-size: 13.5px; padding: 8px 12px 9px; border-radius: 14px; } .c1 { left: -6px; top: 3%; } .c2 { right: -6px; top: 12.5%; } .c3 { left: -6px; top: 65.5%; } }
 main { overflow-x: clip; }   /* cards swinging in never widen the page (clip keeps the sticky stage working) */
 @media (max-width: 760px) { .s90-meter { z-index: 1; padding: 8px 14px 9px; border-radius: 18px; background: rgba(9,9,11,.66); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); } .s90-meter small { font-size: 13px; } .s90-meter b { font-size: 36px; } }
